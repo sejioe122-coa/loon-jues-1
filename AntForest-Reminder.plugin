@@ -1,0 +1,7 @@
+#!name=蚂蚁森林领取提醒
+#!desc=北京时间07:00-09:00每5分钟检查，每30分钟最多提醒一次。仅提醒，不自动领取。
+#!author=AntForest
+#!version=2.0.0
+
+[Script]
+cron "*/5 * * * *" then script("https://raw.githubusercontent.com/sejioe122-coa/loon-jues-1/main/AntForest-Reminder.js") with tag="蚂蚁森林领取提醒", timeout=15
